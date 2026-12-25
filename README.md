@@ -41,8 +41,14 @@ Open http://localhost:5173 and log in with one of the test accounts.
 
 ## 4. Deploy (Vercel)
 
-Import the project in Vercel, add `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`
-as environment variables, and deploy. `vercel.json` makes page refreshes work on every route.
+1. Vercel > Add New > Project: import this GitHub repository. Leave the build settings
+   as they are, `vercel.json` already sets them.
+2. Before clicking Deploy, open **Environment Variables** and add `VITE_SUPABASE_URL` and
+   `VITE_SUPABASE_PUBLISHABLE_KEY` (same values as `.env.local`).
+3. Deploy. If a variable is missing, the build stops and names it. Variables are read at
+   build time, so redeploy after changing one.
+
+`vercel.json` also makes page refreshes work on every route.
 
 ## Project structure
 
